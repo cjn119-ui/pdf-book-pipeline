@@ -50,3 +50,9 @@ I wrote the requirements, architecture and tests, and directed AI coding agents 
 ## License
 
 MIT
+
+---
+
+## About this project
+
+This repository is a **standalone public project**. Implementation was substantially AI-assisted (Claude Code and Codex) under my requirements, design direction, testing and review; see [authorship and verification notes](https://github.com/cjn119-ui/ai-engineering-portfolio/blob/main/docs/contributions.md). Part of my [AI engineering portfolio](https://github.com/cjn119-ui/ai-engineering-portfolio) ([site](https://cjn119-ui.github.io/ai-engineering-portfolio/)).
