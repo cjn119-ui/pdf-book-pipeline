@@ -45,7 +45,7 @@ Fonts: Lato (SIL Open Font License, included in `fonts/` with `OFL.txt`). Point 
 
 ## Provenance and authorship
 
-I wrote the requirements, architecture and tests, and directed AI coding agents (Claude Code and Codex) to write the code. This repository was extracted and generalized from a larger private production system. The cover builder, document exporters and the PDF-recovery stage of that system were left out, and all book content, titles and branding were replaced with a synthetic sample.
+Implementation and tests were substantially written by AI coding agents (Claude Code, Codex); I defined the requirements and architecture, directed the work, and reviewed and accepted the results. This public reference implementation was extracted and generalized from a larger private operational system. The cover builder, document exporters and the PDF-recovery stage of that system were left out, and all book content, titles and branding were replaced with a synthetic sample.
 
 ## License
 
@@ -55,4 +55,4 @@ MIT
 
 ## About this project
 
-This repository is a **standalone public project**. Implementation was substantially AI-assisted (Claude Code and Codex) under my requirements, design direction, testing and review; see [authorship and verification notes](https://github.com/cjn119-ui/ai-engineering-portfolio/blob/main/docs/contributions.md). Part of my [AI engineering portfolio](https://github.com/cjn119-ui/ai-engineering-portfolio) ([site](https://cjn119-ui.github.io/ai-engineering-portfolio/)).
+This repository is a **standalone public project**. Part of my [AI engineering portfolio](https://github.com/cjn119-ui/ai-engineering-portfolio) ([site](https://cjn119-ui.github.io/ai-engineering-portfolio/)).
