@@ -1,5 +1,7 @@
 # pdf-book-pipeline
 
+[![tests](https://github.com/cjn119-ui/pdf-book-pipeline/actions/workflows/tests.yml/badge.svg)](https://github.com/cjn119-ui/pdf-book-pipeline/actions/workflows/tests.yml)
+
 Turns a structured manuscript (`book.json`) into a print-ready 7 x 10 in paperback interior with ReportLab, then **measures the finished PDF** to prove it is fit to upload: trim, page count, embedded fonts, black-and-white, safe-area margins against a mirrored gutter, contents accuracy, part openers on right-hand pages, text fidelity and readability.
 
 ## Problem
